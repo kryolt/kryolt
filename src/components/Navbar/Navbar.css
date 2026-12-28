@@ -1,0 +1,518 @@
+/* =====================================
+   NAVBAR BASE
+===================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    height: 76px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e4eaf4;
+
+    transform: translate3d(0, 0, 0);
+
+    transition:
+        transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        background-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+    will-change: transform;
+}
+
+.navbar,
+.navbar * {
+    box-sizing: border-box;
+}
+
+.navbar-scrolled {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 4px 20px rgba(20, 33, 59, 0.06);
+}
+
+.navbar-hidden {
+    transform: translate3d(0, -110%, 0);
+    pointer-events: none;
+}
+
+.navbar-menu-open {
+    transform: translate3d(0, 0, 0);
+    pointer-events: auto;
+}
+
+/* =====================================
+   NAVBAR CONTAINER
+===================================== */
+
+.navbar-container {
+    width: 100%;
+    max-width: 1440px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* =====================================
+   BRAND
+===================================== */
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.navbar-logo {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.navbar-brand-name {
+    color: #14213b;
+    font-family: var(--font-heading, inherit);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+/* =====================================
+   DESKTOP NAVIGATION
+===================================== */
+
+.navbar-desktop {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 100%;
+}
+
+.navbar-nav-item {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 0;
+    color: #4a5772;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+    color: #315ce8;
+}
+
+.navbar-chevron {
+    transition: transform 0.25s ease;
+}
+
+.navbar-nav-item.dropdown-open .navbar-chevron {
+    transform: rotate(180deg);
+}
+
+/* =====================================
+   DESKTOP DROPDOWN
+===================================== */
+
+.navbar-dropdown {
+    position: absolute;
+    top: calc(100% - 2px);
+    left: -18px;
+    width: 308px;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #dce5f3;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(20, 33, 59, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition:
+        opacity 0.22s ease,
+        transform 0.22s ease,
+        visibility 0.22s ease;
+}
+
+.navbar-nav-item.dropdown-open .navbar-dropdown {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.navbar-dropdown-header {
+    padding: 8px 12px 10px;
+    color: #6e7b94;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.navbar-dropdown-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.navbar-dropdown-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 12px;
+    color: #14213b;
+    text-decoration: none;
+    border-radius: 8px;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.navbar-dropdown-link:hover,
+.navbar-dropdown-link.active {
+    color: #315ce8;
+    background: #f4f7fe;
+}
+
+.navbar-dropdown-link.featured {
+    background: #f4f7fe;
+    color: #315ce8;
+}
+
+.navbar-dropdown-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.navbar-dropdown-content strong {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar-dropdown-content small {
+    color: #6e7b94;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.navbar-dropdown-icon {
+    flex-shrink: 0;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.navbar-dropdown-link:hover .navbar-dropdown-icon,
+.navbar-dropdown-link:focus-visible .navbar-dropdown-icon {
+    opacity: 1;
+}
+
+/* =====================================
+   DESKTOP CTA
+===================================== */
+
+.navbar-link.navbar-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    color: #ffffff;
+    background: #315ce8;
+    border: 1px solid #315ce8;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.navbar-link.navbar-cta:hover,
+.navbar-link.navbar-cta.active {
+    color: #ffffff;
+    background: #2448c2;
+    border-color: #2448c2;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(49, 92, 232, 0.24);
+}
+
+/* =====================================
+   MOBILE TOGGLE
+===================================== */
+
+.navbar-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    color: #14213b;
+    background: #f4f7fe;
+    border: 1px solid #dce5f3;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.navbar-toggle span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+.navbar-mobile {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4eaf4;
+    box-shadow: 0 15px 30px rgba(20, 33, 59, 0.08);
+}
+
+.navbar-mobile-inner {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 22px 22px 28px;
+}
+
+.navbar-mobile-label {
+    margin-bottom: 12px;
+    color: #6e7b94;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.navbar-mobile-group {
+    border-bottom: 1px solid #e4eaf4;
+}
+
+.navbar-mobile-group-cta {
+    border-bottom: 0;
+}
+
+.navbar-mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px 2px;
+    color: #14213b;
+    background: transparent;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navbar-mobile-link.active {
+    color: #315ce8;
+}
+
+.navbar-mobile-link svg {
+    transition: transform 0.25s ease;
+}
+
+.navbar-mobile-link svg.rotated {
+    transform: rotate(180deg);
+}
+
+/* =====================================
+   MOBILE SUBMENU
+===================================== */
+
+.navbar-mobile-submenu {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0 0 10px 12px;
+}
+
+.navbar-mobile-sublink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 10px;
+    color: #4a5772;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-mobile-sublink:hover,
+.navbar-mobile-sublink.active {
+    color: #315ce8;
+    background: #f4f7fe;
+}
+
+/* =====================================
+   MOBILE CTA
+===================================== */
+
+.navbar-mobile-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding: 15px 18px;
+    color: #ffffff;
+    background: #315ce8;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.navbar-mobile-cta:hover,
+.navbar-mobile-cta.active {
+    color: #ffffff;
+    background: #2448c2;
+}
+
+/* =====================================
+   MOBILE FOOTER
+===================================== */
+
+.navbar-mobile-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 18px;
+    color: #6e7b94;
+    border-top: 1px solid #e4eaf4;
+    font-size: 11px;
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+    outline: 3px solid rgba(49, 92, 232, 0.35);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1050px) {
+    .navbar-container {
+        padding: 0 25px;
+    }
+
+    .navbar-desktop {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        height: 68px;
+    }
+
+    .navbar-container {
+        padding: 0 20px;
+    }
+
+    .navbar-desktop,
+    .navbar-link.navbar-cta {
+        display: none;
+    }
+
+    .navbar-toggle {
+        display: flex;
+    }
+
+    .navbar-logo {
+        width: 36px;
+        height: 36px;
+    }
+
+    .navbar-brand-name {
+        font-size: 19px;
+    }
+
+    .navbar-dropdown {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-container {
+        padding: 0 16px;
+    }
+
+    .navbar-mobile-inner {
+        padding: 18px 18px 24px;
+    }
+
+    .navbar-mobile-link {
+        padding: 15px 2px;
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .navbar,
+    .navbar-dropdown,
+    .navbar-link.navbar-cta,
+    .navbar-mobile-link,
+    .navbar-chevron {
+        transition: none !important;
+    }
+
+    .navbar-link.navbar-cta:hover {
+        transform: none;
+    }
+}

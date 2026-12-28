@@ -1,0 +1,331 @@
+/* =========================================
+   WHY KRYOLT SECTION
+========================================= */
+
+.home-why-kryolt {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 68px 0 76px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.home-why-kryolt,
+.home-why-kryolt * {
+    box-sizing: border-box;
+}
+
+.why-kryolt-container {
+    width: min(100% - 100px, 1320px);
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.why-kryolt-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 36px;
+}
+
+.why-heading-content {
+    flex-shrink: 0;
+}
+
+.why-kryolt-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 14px;
+    color: #315ce8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.why-kryolt-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.why-kryolt-heading h2 {
+    margin: 0;
+    color: #14213b;
+    font-size: clamp(34px, 3.5vw, 48px);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -0.04em;
+}
+
+.why-kryolt-heading h2 span {
+    color: #315ce8;
+}
+
+.why-kryolt-heading>p {
+    max-width: 410px;
+    margin: 0 0 5px;
+    color: #4a5772;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   VALUE CARDS GRID
+========================================= */
+
+.why-kryolt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* =========================================
+   VALUE CARD
+========================================= */
+
+.why-kryolt-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 215px;
+    flex-direction: column;
+    padding: 22px 21px 19px;
+    background: #f4f7fe;
+    border: 1px solid #e4eaf4;
+    border-radius: 12px;
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.why-kryolt-card:hover {
+    transform: translateY(-4px);
+    background: #ffffff;
+    border-color: rgba(49, 92, 232, 0.35);
+    box-shadow: 0 14px 32px rgba(20, 33, 59, 0.07);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.why-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.why-card-icon {
+    display: flex;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: #315ce8;
+    background: #ffffff;
+    border: 1px solid #dce5f3;
+    border-radius: 10px;
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.why-kryolt-card:hover .why-card-icon {
+    color: #ffffff;
+    background: #315ce8;
+    border-color: #315ce8;
+    transform: translateY(-2px);
+}
+
+.why-card-number {
+    color: #8c98ad;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.why-card-content {
+    flex: 1;
+}
+
+.why-card-content h3 {
+    margin: 0 0 9px;
+    color: #14213b;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+}
+
+.why-card-content p {
+    margin: 0;
+    color: #4a5772;
+    font-size: 12.5px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.why-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #e4eaf4;
+    color: #315ce8;
+}
+
+.why-card-bottom span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.why-card-bottom svg {
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.why-kryolt-card:hover .why-card-bottom svg {
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+    .home-why-kryolt {
+        padding: 60px 0 68px;
+    }
+
+    .why-kryolt-container {
+        width: calc(100% - 64px);
+    }
+
+    .why-kryolt-heading {
+        gap: 25px;
+    }
+
+    .why-kryolt-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .why-kryolt-card {
+        min-height: 210px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .home-why-kryolt {
+        padding: 48px 0 55px;
+    }
+
+    .why-kryolt-container {
+        width: calc(100% - 40px);
+    }
+
+    .why-kryolt-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 27px;
+    }
+
+    .why-kryolt-heading h2 {
+        font-size: clamp(32px, 8vw, 40px);
+        letter-spacing: -0.03em;
+    }
+
+    .why-kryolt-heading>p {
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .why-kryolt-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .why-kryolt-card {
+        min-height: 190px;
+        padding: 20px;
+    }
+
+    .why-card-top {
+        margin-bottom: 18px;
+    }
+
+    .why-card-content h3 {
+        font-size: 16px;
+    }
+
+    .why-card-content p {
+        font-size: 12.5px;
+    }
+
+    .why-card-bottom {
+        padding-top: 14px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+    .why-kryolt-container {
+        width: calc(100% - 32px);
+    }
+
+    .why-kryolt-heading h2 {
+        font-size: 33px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .why-kryolt-card,
+    .why-card-icon,
+    .why-card-bottom svg {
+        transition: none;
+    }
+
+    .why-kryolt-card:hover,
+    .why-kryolt-card:hover .why-card-icon,
+    .why-kryolt-card:hover .why-card-bottom svg {
+        transform: none;
+    }
+}

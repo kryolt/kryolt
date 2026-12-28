@@ -1,0 +1,363 @@
+/* =========================================
+   HOME PROCESS SECTION
+========================================= */
+
+.home-process {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 68px 0 76px;
+    background: #f4f7fe;
+    overflow: hidden;
+}
+
+.home-process,
+.home-process * {
+    box-sizing: border-box;
+}
+
+.home-process-container {
+    width: min(100% - 100px, 1320px);
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.home-process-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 36px;
+}
+
+.home-process-heading-content {
+    flex-shrink: 0;
+}
+
+.home-process-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 14px;
+    color: #315ce8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.home-process-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.home-process-heading h2 {
+    margin: 0;
+    color: #14213b;
+    font-size: clamp(34px, 3.5vw, 48px);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -0.04em;
+}
+
+.home-process-heading h2 span {
+    color: #315ce8;
+}
+
+.home-process-heading>p {
+    max-width: 410px;
+    margin: 0 0 5px;
+    color: #4a5772;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   PROCESS GRID
+========================================= */
+
+.home-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* =========================================
+   PROCESS CARD
+========================================= */
+
+.home-process-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 215px;
+    flex-direction: column;
+    padding: 21px 19px 18px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e4eaf4;
+    border-radius: 12px;
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-process-card::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 18px;
+    right: 18px;
+    height: 2px;
+    background: #315ce8;
+    border-radius: 0 0 5px 5px;
+    opacity: 0;
+    transform: scaleX(0.5);
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+
+.home-process-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(49, 92, 232, 0.35);
+    box-shadow: 0 14px 32px rgba(20, 33, 59, 0.07);
+}
+
+.home-process-card:hover::before {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.home-process-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.home-process-number {
+    color: #8c98ad;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.home-process-icon {
+    display: flex;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: #315ce8;
+    background: #f4f7fe;
+    border: 1px solid #e4eaf4;
+    border-radius: 10px;
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.home-process-card:hover .home-process-icon {
+    color: #ffffff;
+    background: #315ce8;
+    border-color: #315ce8;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.home-process-card-content {
+    flex: 1;
+}
+
+.home-process-card h3 {
+    margin: 0 0 9px;
+    color: #14213b;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+}
+
+.home-process-card p {
+    max-width: 270px;
+    margin: 0;
+    color: #4a5772;
+    font-size: 12.5px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.home-process-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #edf1f7;
+    color: #315ce8;
+}
+
+.home-process-card-bottom span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+}
+
+.home-process-card-bottom svg {
+    flex-shrink: 0;
+    opacity: 0;
+    transform: translate(-4px, 4px);
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+
+.home-process-card:hover .home-process-card-bottom svg {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+    .home-process {
+        padding: 60px 0 68px;
+    }
+
+    .home-process-container {
+        width: calc(100% - 64px);
+    }
+
+    .home-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .home-process-card {
+        min-height: 205px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+    .home-process {
+        padding: 48px 0 55px;
+    }
+
+    .home-process-container {
+        width: calc(100% - 40px);
+    }
+
+    .home-process-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 27px;
+    }
+
+    .home-process-heading h2 {
+        font-size: clamp(32px, 8vw, 40px);
+        letter-spacing: -0.03em;
+    }
+
+    .home-process-heading>p {
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .home-process-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .home-process-card {
+        min-height: 185px;
+        padding: 20px;
+    }
+
+    .home-process-card-top {
+        margin-bottom: 18px;
+    }
+
+    .home-process-card h3 {
+        font-size: 16px;
+    }
+
+    .home-process-card p {
+        max-width: 100%;
+        font-size: 12.5px;
+    }
+
+    .home-process-card-bottom {
+        padding-top: 14px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+    .home-process-container {
+        width: calc(100% - 32px);
+    }
+
+    .home-process-heading h2 {
+        font-size: 32px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-process-card,
+    .home-process-card::before,
+    .home-process-icon,
+    .home-process-card-bottom svg {
+        transition: none;
+    }
+
+    .home-process-card:hover,
+    .home-process-card:hover .home-process-icon,
+    .home-process-card:hover .home-process-card-bottom svg {
+        transform: none;
+    }
+
+    .home-process-card:hover::before {
+        opacity: 0;
+    }
+
+    .home-process-card:hover .home-process-card-bottom svg {
+        opacity: 0;
+    }
+}

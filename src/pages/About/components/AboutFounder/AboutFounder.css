@@ -1,0 +1,247 @@
+/* =========================================
+   ABOUT FOUNDER (LIGHT WHITE + BLUE)
+========================================= */
+
+.about-founder-section {
+    width: 100%;
+    padding: 78px 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e4eaf4;
+    color: #14213b;
+    font-family: inherit;
+}
+
+.about-founder-section,
+.about-founder-section * {
+    box-sizing: border-box;
+}
+
+.about-founder-container {
+    width: min(100% - 100px, 1240px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: center;
+    gap: clamp(36px, 5vw, 76px);
+}
+
+/* Founder Visual */
+
+.founder-visual {
+    position: relative;
+    width: 100%;
+}
+
+.founder-image-placeholder {
+    position: relative;
+    width: 100%;
+    height: 468px;
+    background: linear-gradient(160deg, #f4f7fe 0%, #e8effc 100%);
+    border: 1px solid #dce5f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 14px 34px rgba(20, 33, 59, 0.06);
+}
+
+.founder-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.founder-monogram-fallback {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #315ce8;
+}
+
+.founder-monogram-fallback span {
+    font-size: 112px;
+    font-weight: 700;
+    line-height: 1;
+    opacity: 0.22;
+}
+
+.founder-monogram-fallback small {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    opacity: 0.55;
+}
+
+.founder-image-caption {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #dce5f3;
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px rgba(20, 33, 59, 0.08);
+}
+
+.founder-caption-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #315ce8;
+}
+
+.founder-image-caption span:last-child {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    color: #14213b;
+}
+
+/* Founder Content */
+
+.founder-content {
+    width: 100%;
+}
+
+.founder-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    color: #315ce8;
+}
+
+.founder-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.founder-content h2 {
+    margin: 0 0 24px;
+    font-family: inherit;
+    font-size: clamp(34px, 3.8vw, 48px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    color: #14213b;
+}
+
+.founder-content h2 span {
+    color: #315ce8;
+}
+
+.founder-identity-card {
+    margin-bottom: 22px;
+    padding: 16px 20px;
+    background: #f4f7fe;
+    border-left: 3px solid #315ce8;
+    border-radius: 0 10px 10px 0;
+}
+
+.founder-content h3 {
+    margin: 0 0 4px;
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 700;
+    color: #14213b;
+}
+
+.founder-designation {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #315ce8;
+}
+
+.founder-description {
+    max-width: 550px;
+    margin: 0 0 14px;
+    font-size: 15px;
+    line-height: 1.82;
+    color: #4a5772;
+}
+
+.founder-description:last-child {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+    .about-founder-container {
+        width: calc(100% - 64px);
+        gap: 44px;
+    }
+
+    .founder-image-placeholder {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-founder-section {
+        padding: 56px 0;
+    }
+
+    .about-founder-container {
+        width: min(100% - 36px, 560px);
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .founder-image-placeholder {
+        height: 370px;
+    }
+
+    .founder-monogram-fallback span {
+        font-size: 92px;
+    }
+
+    .founder-content h2 {
+        font-size: 34px;
+    }
+
+    .founder-description {
+        font-size: 14.5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-founder-container {
+        width: calc(100% - 30px);
+    }
+
+    .founder-image-placeholder {
+        height: 316px;
+    }
+
+    .founder-identity-card {
+        padding: 14px 16px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-founder-section,
+    .about-founder-section * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}

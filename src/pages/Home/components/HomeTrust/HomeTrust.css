@@ -1,0 +1,335 @@
+/* =========================================
+   HOME TRUST SECTION
+========================================= */
+
+.home-trust {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 62px 0 70px;
+    background: #f4f7fe;
+    overflow: hidden;
+}
+
+.home-trust,
+.home-trust * {
+    box-sizing: border-box;
+}
+
+.home-trust-container {
+    width: min(100% - 100px, 1320px);
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.home-trust-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.home-trust-heading-content {
+    max-width: 600px;
+}
+
+.home-trust-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 13px;
+    color: #315ce8;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.home-trust-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.home-trust-heading h2 {
+    margin: 0;
+    color: #14213b;
+    font-size: clamp(32px, 3.5vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.home-trust-heading h2 span {
+    color: #315ce8;
+}
+
+.home-trust-heading>p {
+    max-width: 390px;
+    margin: 0 0 5px;
+    color: #4a5772;
+    font-size: 13.5px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   TRUST CARDS
+========================================= */
+
+.home-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.home-trust-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 215px;
+    flex-direction: column;
+    padding: 22px 21px 19px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e4eaf4;
+    border-radius: 12px;
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-trust-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(49, 92, 232, 0.35);
+    box-shadow: 0 13px 30px rgba(20, 33, 59, 0.07);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.home-trust-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 21px;
+}
+
+.home-trust-icon {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: #315ce8;
+    background: #f4f7fe;
+    border: 1px solid #dce5f3;
+    border-radius: 10px;
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.home-trust-card:hover .home-trust-icon {
+    color: #ffffff;
+    background: #315ce8;
+    border-color: #315ce8;
+    transform: translateY(-2px);
+}
+
+.home-trust-number {
+    color: #c2cad7;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.home-trust-card-content {
+    flex: 1;
+}
+
+.home-trust-card-content h3 {
+    margin: 0 0 9px;
+    color: #14213b;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.4;
+}
+
+.home-trust-card-content p {
+    margin: 0;
+    color: #4a5772;
+    font-size: 12.5px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.home-trust-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 19px;
+    padding-top: 13px;
+    border-top: 1px solid #edf1f7;
+}
+
+.home-trust-card-bottom span {
+    color: #6e7b94;
+    font-size: 8.5px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.home-trust-card-bottom svg {
+    flex-shrink: 0;
+    color: #315ce8;
+    transition: transform 0.25s ease;
+}
+
+.home-trust-card:hover .home-trust-card-bottom svg {
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   SECTION FOOTER
+========================================= */
+
+.home-trust-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 26px;
+    padding-top: 16px;
+    border-top: 1px solid #dce5f3;
+}
+
+.home-trust-footer span {
+    color: #6e7b94;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+    .home-trust {
+        padding: 55px 0 62px;
+    }
+
+    .home-trust-container {
+        width: calc(100% - 64px);
+    }
+
+    .home-trust-heading {
+        gap: 25px;
+    }
+
+    .home-trust-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-trust-card {
+        min-height: 210px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .home-trust {
+        padding: 46px 0 50px;
+    }
+
+    .home-trust-container {
+        width: calc(100% - 36px);
+    }
+
+    .home-trust-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+        margin-bottom: 25px;
+    }
+
+    .home-trust-heading h2 {
+        font-size: 33px;
+        letter-spacing: -0.03em;
+    }
+
+    .home-trust-heading>p {
+        font-size: 12.5px;
+    }
+
+    .home-trust-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .home-trust-card {
+        min-height: 190px;
+        padding: 20px;
+    }
+
+    .home-trust-card-top {
+        margin-bottom: 18px;
+    }
+
+    .home-trust-card-content h3 {
+        font-size: 16px;
+    }
+
+    .home-trust-card-content p {
+        font-size: 12.5px;
+    }
+
+    .home-trust-footer {
+        margin-top: 22px;
+    }
+
+    .home-trust-footer span {
+        font-size: 8.5px;
+        letter-spacing: 0.9px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-trust-card,
+    .home-trust-icon,
+    .home-trust-card-bottom svg {
+        transition: none;
+    }
+
+    .home-trust-card:hover,
+    .home-trust-card:hover .home-trust-icon,
+    .home-trust-card:hover .home-trust-card-bottom svg {
+        transform: none;
+    }
+}

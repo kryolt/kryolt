@@ -1,0 +1,264 @@
+/* =========================================
+   ABOUT VALUES (LIGHT WHITE + BLUE)
+========================================= */
+
+.about-values {
+    width: 100%;
+    padding: 78px 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e4eaf4;
+    color: #14213b;
+    font-family: inherit;
+}
+
+.about-values,
+.about-values * {
+    box-sizing: border-box;
+}
+
+.about-values-container {
+    width: min(100% - 100px, 1320px);
+    margin: 0 auto;
+}
+
+/* HEADING */
+
+.about-values-heading {
+    max-width: 650px;
+    margin-bottom: 38px;
+}
+
+.about-values-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 15px;
+    color: #315ce8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.about-values-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.about-values-heading h2 {
+    margin: 0 0 14px;
+    color: #14213b;
+    font-family: inherit;
+    font-size: clamp(34px, 3.8vw, 50px);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.15;
+}
+
+.about-values-heading h2 span {
+    color: #315ce8;
+}
+
+.about-values-heading p {
+    max-width: 510px;
+    margin: 0;
+    color: #4a5772;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* GRID */
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.about-value-card {
+    position: relative;
+    min-height: 268px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #dce5f3;
+    border-radius: 12px;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.about-value-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #315ce8;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.about-value-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(49, 92, 232, 0.36);
+    box-shadow: 0 14px 32px rgba(20, 33, 59, 0.06);
+}
+
+.about-value-card:hover::before {
+    opacity: 1;
+}
+
+/* CARD TOP */
+
+.about-value-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 26px;
+}
+
+.about-value-top>span {
+    color: #315ce8;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.about-value-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #315ce8;
+    background: #f4f7fe;
+    border: 1px solid #dce5f3;
+    border-radius: 10px;
+}
+
+/* CARD CONTENT */
+
+.about-value-card h3 {
+    margin: 0 0 11px;
+    color: #14213b;
+    font-family: inherit;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.about-value-card p {
+    margin: 0;
+    color: #4a5772;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-value-line {
+    width: 36px;
+    height: 2.5px;
+    margin-top: auto;
+    padding-top: 0;
+    background: #315ce8;
+    border-radius: 999px;
+    transition: width 0.25s ease;
+}
+
+.about-value-card:hover .about-value-line {
+    width: 64px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .about-values-container {
+        width: calc(100% - 64px);
+    }
+
+    .about-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-value-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .about-values {
+        padding: 56px 0;
+    }
+
+    .about-values-container {
+        width: min(100% - 36px, 600px);
+    }
+
+    .about-values-heading {
+        margin-bottom: 30px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .about-value-card:last-child {
+        grid-column: auto;
+    }
+
+    .about-value-card {
+        min-height: 232px;
+        padding: 24px;
+    }
+
+    .about-value-top {
+        margin-bottom: 22px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .about-values {
+        padding: 46px 0;
+    }
+
+    .about-values-container {
+        width: calc(100% - 30px);
+    }
+
+    .about-values-heading h2 {
+        font-size: 33px;
+        letter-spacing: -0.03em;
+    }
+
+    .about-values-heading p {
+        font-size: 14px;
+    }
+
+    .about-value-card {
+        min-height: 218px;
+        padding: 22px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-values,
+    .about-values * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}

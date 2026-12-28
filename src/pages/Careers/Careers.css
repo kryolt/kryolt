@@ -1,0 +1,80 @@
+/* =========================================
+   KRYOLT CAREERS PAGE
+   Main Layout (LIGHT WHITE + BLUE)
+========================================= */
+
+.careers-page {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
+    background: #ffffff;
+    color: #14213b;
+    font-family: inherit;
+}
+
+.careers-page,
+.careers-page * {
+    box-sizing: border-box;
+}
+
+.careers-page button,
+.careers-page input,
+.careers-page select,
+.careers-page textarea {
+    font: inherit;
+}
+
+.careers-page button {
+    cursor: pointer;
+}
+
+.careers-page a {
+    text-decoration: none;
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Anchor section positioning */
+
+#careers-opportunities,
+#careers-application {
+    scroll-margin-top: 90px;
+}
+
+/* Prevent horizontal overflow */
+
+.careers-page img,
+.careers-page svg {
+    max-width: 100%;
+}
+
+/* Accessibility */
+
+.careers-page button:focus-visible,
+.careers-page a:focus-visible,
+.careers-page input:focus-visible,
+.careers-page select:focus-visible,
+.careers-page textarea:focus-visible {
+    outline: 3px solid rgba(49, 92, 232, 0.35);
+    outline-offset: 3px;
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .careers-page *,
+    .careers-page *::before,
+    .careers-page *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        transform: none !important;
+    }
+}

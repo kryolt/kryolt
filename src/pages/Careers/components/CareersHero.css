@@ -1,0 +1,333 @@
+/* =========================================
+   KRYOLT CAREERS HERO
+   Light White + Blue | Minimal | Responsive
+========================================= */
+
+.careers-hero {
+    position: relative;
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Navbar ke saath extra gap removed */
+    margin: 0;
+    padding: 44px 24px 68px;
+
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(180deg, #f4f7fe 0%, #ffffff 100%);
+    border-bottom: 1px solid #e4eaf4;
+    color: #14213b;
+    text-align: center;
+    font-family: inherit;
+}
+
+.careers-hero *,
+.careers-hero *::before,
+.careers-hero *::after {
+    box-sizing: border-box;
+}
+
+/* Background */
+
+.careers-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.careers-hero-grid {
+    position: absolute;
+    inset: 0;
+    opacity: 0.55;
+    background-image:
+        linear-gradient(rgba(20, 33, 59, 0.032) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20, 33, 59, 0.032) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(to bottom, #000000, transparent 92%);
+}
+
+.careers-hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+}
+
+.careers-orb-one {
+    width: 400px;
+    height: 400px;
+    top: -210px;
+    right: -110px;
+    background: rgba(49, 92, 232, 0.14);
+}
+
+.careers-orb-two {
+    width: 340px;
+    height: 340px;
+    bottom: -200px;
+    left: -110px;
+    background: rgba(49, 92, 232, 0.1);
+}
+
+/* Main Container */
+
+.careers-hero-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.careers-hero-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Badge */
+
+.careers-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border: 1px solid #dce5f3;
+    border-radius: 999px;
+    color: #315ce8;
+    background: #ffffff;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    box-shadow: 0 4px 14px rgba(20, 33, 59, 0.04);
+}
+
+.careers-hero-badge svg {
+    flex-shrink: 0;
+}
+
+/* Heading */
+
+.careers-hero-content h1 {
+    max-width: 900px;
+    margin: 22px auto 16px;
+    color: #14213b;
+    font-size: clamp(44px, 5.6vw, 72px);
+    font-weight: 700;
+    line-height: 1.09;
+    letter-spacing: -0.04em;
+}
+
+.careers-hero-content h1 span {
+    color: #315ce8;
+}
+
+/* Description */
+
+.careers-hero-content>p {
+    max-width: 640px;
+    margin: 0 auto;
+    color: #4a5772;
+    font-size: 15.5px;
+    font-weight: 400;
+    line-height: 1.82;
+}
+
+/* Buttons */
+
+.careers-hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.careers-hero-primary,
+.careers-hero-secondary {
+    min-height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 24px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    transition:
+        background-color 0.22s ease,
+        border-color 0.22s ease,
+        color 0.22s ease,
+        transform 0.22s ease,
+        box-shadow 0.22s ease;
+}
+
+.careers-hero-primary {
+    border: 1px solid #315ce8;
+    color: #ffffff;
+    background: #315ce8;
+    box-shadow: 0 8px 22px rgba(49, 92, 232, 0.2);
+}
+
+.careers-hero-primary:hover {
+    border-color: #2448c2;
+    background: #2448c2;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(49, 92, 232, 0.26);
+}
+
+.careers-hero-secondary {
+    border: 1px solid #dce5f3;
+    color: #14213b;
+    background: #ffffff;
+}
+
+.careers-hero-secondary:hover {
+    border-color: #315ce8;
+    color: #315ce8;
+    background: #f4f7fe;
+    transform: translateY(-2px);
+}
+
+.careers-hero-buttons button svg {
+    flex-shrink: 0;
+    transition: transform 0.22s ease;
+}
+
+.careers-hero-primary:hover svg {
+    transform: translateX(3px);
+}
+
+.careers-hero-secondary:hover svg {
+    transform: translateY(3px);
+}
+
+/* Bottom Note */
+
+.careers-hero-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 22px;
+    color: #6e7b94;
+    font-size: 12.5px;
+    line-height: 1.6;
+}
+
+.careers-hero-bottom-note svg {
+    flex-shrink: 0;
+    color: #315ce8;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .careers-hero {
+        padding: 34px 24px 54px;
+    }
+
+    .careers-hero-content h1 {
+        font-size: clamp(40px, 7vw, 56px);
+        letter-spacing: -0.035em;
+    }
+
+    .careers-hero-content>p {
+        max-width: 570px;
+        font-size: 14.5px;
+    }
+
+    .careers-orb-one {
+        right: -210px;
+    }
+
+    .careers-orb-two {
+        left: -210px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .careers-hero {
+        padding: 26px 18px 44px;
+    }
+
+    .careers-hero-badge {
+        gap: 7px;
+        padding: 8px 13px;
+        font-size: 9.5px;
+        letter-spacing: 1.1px;
+    }
+
+    .careers-hero-content h1 {
+        margin: 20px auto 14px;
+        font-size: clamp(36px, 9.5vw, 44px);
+        line-height: 1.14;
+        letter-spacing: -0.03em;
+    }
+
+    .careers-hero-content>p {
+        font-size: 13.5px;
+        line-height: 1.8;
+    }
+
+    .careers-hero-buttons {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 22px;
+    }
+
+    .careers-hero-primary,
+    .careers-hero-secondary {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .careers-hero-bottom-note {
+        max-width: 300px;
+        margin-top: 18px;
+        font-size: 11.5px;
+        text-align: center;
+    }
+
+    .careers-orb-one {
+        width: 280px;
+        height: 280px;
+        top: -160px;
+        right: -180px;
+    }
+
+    .careers-orb-two {
+        width: 260px;
+        height: 260px;
+        bottom: -170px;
+        left: -180px;
+    }
+
+    .careers-hero-grid {
+        background-size: 40px 40px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .careers-hero *,
+    .careers-hero *::before,
+    .careers-hero *::after {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}

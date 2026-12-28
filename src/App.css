@@ -1,0 +1,130 @@
+.main-content {
+  width: 100%;
+  min-height: calc(100vh - 82px);
+  background: #ffffff;
+  color: #14213b;
+}
+
+.page-placeholder {
+  padding: 24px 0 0;
+}
+
+.page-container {
+  width: min(100% - 64px, 1440px);
+  margin: 0 auto;
+}
+
+.page-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid #dce5f3;
+  background: #ffffff;
+  color: var(--primary, #315ce8);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.page-placeholder h1 {
+  max-width: 900px;
+  margin: 0;
+  font-family: var(--font-heading, inherit);
+  font-size: clamp(40px, 6.2vw, 76px);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  color: #14213b;
+}
+
+.page-placeholder p {
+  max-width: 580px;
+  margin: 20px 0 0;
+  color: var(--text, #4a5772);
+  font-size: 16px;
+  line-height: 1.82;
+}
+
+/* 404 SHELL */
+
+.not-found-page {
+  padding: 96px 0 112px;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(49, 92, 232, 0.08), transparent 44%),
+    linear-gradient(180deg, #f4f7fe 0%, #ffffff 100%);
+  border-bottom: 1px solid #e4eaf4;
+}
+
+.not-found-card {
+  padding: 48px;
+  border-radius: 20px;
+  border: 1px solid #dce5f3;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(20, 33, 59, 0.05);
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.not-found-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.not-found-btn.primary {
+  background: #315ce8;
+  color: #ffffff;
+}
+
+.not-found-btn.primary:hover {
+  background: #2448c2;
+  transform: translateY(-1px);
+}
+
+.not-found-btn.secondary {
+  background: #f4f7fe;
+  color: #14213b;
+  border: 1px solid #dce5f3;
+}
+
+.not-found-btn.secondary:hover {
+  border-color: #315ce8;
+  color: #315ce8;
+}
+
+.not-found-btn:focus-visible {
+  outline: 3px solid rgba(49, 92, 232, 0.35);
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .not-found-page {
+    padding: 64px 0 84px;
+  }
+
+  .not-found-card {
+    padding: 28px 22px;
+    border-radius: 16px;
+  }
+
+  .page-container {
+    width: min(100% - 36px, 1440px);
+  }
+
+  .page-placeholder h1 {
+    letter-spacing: -0.03em;
+  }
+}

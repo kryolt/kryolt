@@ -1,0 +1,56 @@
+/* =========================================
+   KRYOLT WORK PAGE
+========================================= */
+
+.work-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background: #ffffff;
+    color: #14213b;
+    font-family: inherit;
+}
+
+.work-page,
+.work-page * {
+    box-sizing: border-box;
+}
+
+/* FULL WIDTH SECTIONS */
+
+.work-page>section {
+    position: relative;
+    width: 100%;
+    margin: 0;
+}
+
+/* RESPONSIVE MEDIA */
+
+.work-page img,
+.work-page video {
+    display: block;
+    max-width: 100%;
+}
+
+/* ACCESSIBILITY */
+
+.work-page a:focus-visible,
+.work-page button:focus-visible {
+    outline: 3px solid rgba(49, 92, 232, 0.35);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .work-page *,
+    .work-page *::before,
+    .work-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        transform: none !important;
+    }
+}

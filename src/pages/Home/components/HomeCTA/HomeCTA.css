@@ -1,0 +1,336 @@
+/* =========================================
+   HOME CTA SECTION
+========================================= */
+
+.home-cta {
+    width: 100%;
+    padding: 42px 0 50px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.home-cta,
+.home-cta * {
+    box-sizing: border-box;
+}
+
+.home-cta-container {
+    width: min(100% - 100px, 1320px);
+    margin: 0 auto;
+}
+
+/* =========================================
+   CTA CARD
+========================================= */
+
+.home-cta-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 245px;
+    padding: 34px 40px 58px;
+    overflow: hidden;
+    background: #14213b;
+    border: 1px solid #26344d;
+    border-radius: 13px;
+}
+
+/* =========================================
+   BACKGROUND EFFECTS
+========================================= */
+
+.home-cta-glow {
+    position: absolute;
+    top: -180px;
+    right: -80px;
+    width: 380px;
+    height: 380px;
+    background: rgba(49, 92, 232, 0.22);
+    filter: blur(110px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.home-cta-grid-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 38px 38px;
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+/* =========================================
+   CTA CONTENT
+========================================= */
+
+.home-cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
+}
+
+.home-cta-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #91aaff;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+.home-cta-label::before {
+    content: "";
+    width: 19px;
+    height: 2px;
+    background: #315ce8;
+}
+
+.home-cta-content h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(30px, 3.2vw, 39px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.035em;
+}
+
+.home-cta-content h2 span {
+    color: #7899ff;
+}
+
+.home-cta-content p {
+    max-width: 430px;
+    margin: 11px 0 18px;
+    color: #b8c5d9;
+    font-size: 12.5px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   CTA BUTTONS
+========================================= */
+
+.home-cta-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.home-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 41px;
+    padding: 0 18px;
+    color: #ffffff;
+    background: #315ce8;
+    border: 1px solid #315ce8;
+    border-radius: 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-cta-button:hover {
+    background: #2448c2;
+    border-color: #2448c2;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(49, 92, 232, 0.28);
+}
+
+.home-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d5dbea;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.home-cta-secondary svg {
+    transition: transform 0.25s ease;
+}
+
+.home-cta-secondary:hover {
+    color: #91aaff;
+}
+
+.home-cta-secondary:hover svg {
+    transform: translateX(4px);
+}
+
+/* =========================================
+   BOTTOM STRIP
+========================================= */
+
+.home-cta-bottom {
+    position: absolute;
+    right: 40px;
+    bottom: 15px;
+    left: 40px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-cta-bottom span {
+    color: #94a3b8;
+    font-size: 8.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+    .home-cta {
+        padding: 38px 0 44px;
+    }
+
+    .home-cta-container {
+        width: calc(100% - 64px);
+    }
+
+    .home-cta-card {
+        min-height: 235px;
+        padding: 32px 30px 55px;
+    }
+
+    .home-cta-content h2 {
+        font-size: 36px;
+    }
+
+    .home-cta-bottom {
+        right: 30px;
+        left: 30px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .home-cta {
+        padding: 32px 0 38px;
+    }
+
+    .home-cta-container {
+        width: calc(100% - 36px);
+    }
+
+    .home-cta-card {
+        min-height: 0;
+        padding: 28px 21px 65px;
+        border-radius: 11px;
+    }
+
+    .home-cta-content {
+        width: 100%;
+    }
+
+    .home-cta-content h2 {
+        font-size: clamp(29px, 7.5vw, 34px);
+        letter-spacing: -0.03em;
+    }
+
+    .home-cta-content p {
+        margin: 10px 0 17px;
+        font-size: 12.5px;
+    }
+
+    .home-cta-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .home-cta-button {
+        width: 100%;
+        min-height: 42px;
+    }
+
+    .home-cta-secondary {
+        justify-content: center;
+        padding: 6px 0;
+    }
+
+    .home-cta-bottom {
+        right: 21px;
+        bottom: 15px;
+        left: 21px;
+    }
+
+    .home-cta-bottom span {
+        font-size: 7.5px;
+        letter-spacing: 0.8px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+    .home-cta-container {
+        width: calc(100% - 28px);
+    }
+
+    .home-cta-card {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .home-cta-content h2 {
+        font-size: 29px;
+    }
+
+    .home-cta-bottom {
+        right: 18px;
+        left: 18px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.home-cta-button:focus-visible,
+.home-cta-secondary:focus-visible {
+    outline: 3px solid #91aaff;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-cta-button,
+    .home-cta-secondary,
+    .home-cta-secondary svg {
+        transition: none;
+    }
+
+    .home-cta-button:hover,
+    .home-cta-secondary:hover svg {
+        transform: none;
+    }
+}

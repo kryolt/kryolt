@@ -1,0 +1,64 @@
+/* =========================================
+   KRYOLT CONTACT PAGE
+   Main Layout (LIGHT WHITE + BLUE)
+========================================= */
+
+.contact-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background: #ffffff;
+    color: #14213b;
+    font-family: inherit;
+}
+
+.contact-page,
+.contact-page * {
+    box-sizing: border-box;
+}
+
+.contact-page>section {
+    width: 100%;
+}
+
+.contact-page button,
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    font: inherit;
+}
+
+.contact-page button {
+    cursor: pointer;
+}
+
+.contact-page a {
+    text-decoration: none;
+}
+
+.contact-page img,
+.contact-page svg {
+    max-width: 100%;
+}
+
+.contact-page button:focus-visible,
+.contact-page a:focus-visible,
+.contact-page input:focus-visible,
+.contact-page select:focus-visible,
+.contact-page textarea:focus-visible {
+    outline: 3px solid rgba(49, 92, 232, 0.35);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        transform: none !important;
+    }
+}
