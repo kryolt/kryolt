@@ -7,7 +7,7 @@ const socials = [
     {
         id: "instagram",
         name: "Instagram",
-        url: "https://www.instagram.com/kryolt.co/",
+        url: "https://www.instagram.com/kryoltglobal/",
         icon: (
             <>
                 <rect x="3" y="3" width="18" height="18" rx="5" />
